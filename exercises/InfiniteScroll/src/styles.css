@@ -1,43 +1,115 @@
 /* Reset some default styles */
 * {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
 
 body {
-    font-family: Arial, sans-serif;
-    line-height: 1.6;
-    background-color: #f4f4f4;
-    color: #333;
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  background-color: #f4f4f4;
+  color: #333;
 }
 
 /* Basic layout styles */
 header {
-    background-color: #333;
-    color: #fff;
-    padding: 10px;
-    text-align: center;
+  background-color: #333;
+  color: #fff;
+  padding: 10px;
+  text-align: center;
 }
 
 header h1 {
-    font-size: 24px;
+  font-size: 24px;
 }
 
 main {
-    display: flex;
-    justify-content: center;
-    margin: 40px 0;
+  display: flex;
+  justify-content: center;
+  margin: 40px 0;
 }
 
 footer {
-    background-color: #333;
-    color: #fff;
-    text-align: center;
-    padding: 10px;
-    position: absolute;
-    bottom: 0;
-    width: 100%;
+  background-color: #333;
+  color: #fff;
+  text-align: center;
+  padding: 10px;
+  position: absolute;
+  bottom: 0;
+  width: 100%;
 }
 
 /* Add your CSS below here */
+:root {
+  --color-white: #ffffff;
+  --color-blue: #4dc2f4;
+  --color-black: #111;
+  --color-dark-grey: #222;
+  --color-grey: #333;
+}
+
+body {
+  background-color: var(--color-black);
+  color: var(--color-white);
+}
+
+main {
+  flex-direction: column;
+  align-items: center;
+  justify-content: start;
+  height: 80vh;
+  overflow: hidden;
+}
+
+#testimonial-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.575rem;
+  background-color: var(--color-dark-grey);
+  padding: 1rem;
+  margin: 1rem;
+  border-radius: 8px;
+  width: auto;
+  overflow-y: scroll;
+}
+
+.testimonial {
+  display: flex;
+  justify-content: start;
+  gap: 1rem;
+  background-color: var(--color-grey);
+  padding: 1rem;
+  border-radius: 6px;
+  border-left: 2px solid var(--color-blue);
+}
+
+.img-placeholder {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 50px;
+  min-width: 50px;
+  height: 50px;
+  min-height: 50px;
+  border-radius: 50%;
+  background-color: var(--color-dark-grey);
+  color: var(--color-blue);
+  font-size: 1.175rem;
+  font-weight: bold;
+}
+
+h3 {
+  font-size: 1rem;
+}
+
+p {
+  max-width: 60ch;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+  line-clamp: 3;
+  overflow: hidden;
+  font-size: 0.875rem;
+}
