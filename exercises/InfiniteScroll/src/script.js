@@ -12,12 +12,21 @@ async function fetchTestimonials() {
     isLoading = true;
 
     const url = `${apiUrl}?limit=5${after ? `&after=${after}` : ''}`;
-    const proxyUrl = `https://corsproxy.io/?url=${encodeURIComponent(url)}`; // Brug proxy til at omgå CORS
+    const proxyUrl = `https://corsproxy.io/?url=${encodeURIComponent(url)}`;
 
     try {
-        const response = await fetch(proxyUrl); // Anmod via proxy-URL'en
+        const response = await fetch(proxyUrl);
         const data = await response.json();
-
+        
+        if (!after) {
+            const heading = document.createElement('h2');
+            heading.textContent = 'Testimonials';
+            heading.style.textAlign = 'center';
+            heading.style.margin = '20px 0';
+            heading.style.color = 'white';
+            testimonialContainer.appendChild(heading);
+          }
+          
         if (data.testimonials.length > 0) {
             after = data.testimonials[data.testimonials.length - 1].id;
         }

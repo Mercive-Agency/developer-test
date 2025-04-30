@@ -35,9 +35,41 @@ footer {
     color: #fff;
     text-align: center;
     padding: 10px;
-    position: absolute;
+    /*position: absolute;*/
     bottom: 0;
     width: 100%;
 }
 
 /* Add your CSS below here */
+html, body {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+main {
+    flex: 1;
+}
+
+#stock-list {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.stock-item {
+    background-color: #fff;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.stock-item h2 {
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.stock-item p {
+    margin: 5px 0;
+}
