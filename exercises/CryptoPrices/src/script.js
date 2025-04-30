@@ -7,7 +7,7 @@ document.addEventListener('DOMContentLoaded', () => {
   const nextButton = document.getElementById('next-button');
 
   let currentPage = 1;
-  const totalPages = 10;
+  const totalPages = 3;
 
   function fetchCryptoData(page) {
     const apiUrl = `https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&order=market_cap_desc&per_page=10&page=${page}&sparkline=false&locale=en`;
@@ -60,15 +60,12 @@ document.addEventListener('DOMContentLoaded', () => {
   backButton.addEventListener('click', () => {
     if (currentPage > 1) {
       currentPage--;
-      updateButtons();        // <- flyttet her
       fetchCryptoData(currentPage);
     }
   });
-  
   nextButton.addEventListener('click', () => {
     if (currentPage < totalPages) {
       currentPage++;
-      updateButtons();        // <- flyttet her
       fetchCryptoData(currentPage);
     }
   });
