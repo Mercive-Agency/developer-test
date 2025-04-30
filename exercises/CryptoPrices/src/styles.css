@@ -35,9 +35,109 @@ footer {
     color: #fff;
     text-align: center;
     padding: 10px;
-    position: absolute;
-    bottom: 0;
+    /*position: absolute;
+    bottom: 0;*/
     width: 100%;
 }
 
 /* Add your CSS below here */
+body {
+    background-color: #333;
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: auto;
+    background-color: #1e1e1e;
+    color: white;
+}
+
+caption {
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+    font-weight: bold;
+}
+
+th, td {
+    border: 1px solid #444;
+    padding: 0.5rem 1rem;
+    text-align: left;
+    font-size: clamp(0.8rem, 1vw + 0.5rem, 1rem);
+}
+
+th {
+    color: #00BFFF;
+}
+
+.coin-cell {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+}
+
+.coin-text {
+    display: flex;
+    flex-direction: column;
+    line-height: 1.2;
+}
+
+.coin-symbol {
+    font-weight: bold;
+}
+
+.coin-name {
+    font-size: 0.8rem;
+    color: #aaa;
+}
+
+.price-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.price-main {
+    font-weight: bold;
+    margin-right: 0.7rem;
+}
+
+.price-change {
+    display: flex;
+    gap: 0.7rem;
+    justify-content: flex-end;
+    text-align: right;
+
+    .high {
+        background-color: #14532d;
+        color: #86efac;
+        padding: 0.2rem 0.3rem;
+        border-radius: 0.3rem;
+    }
+    .low {
+        background-color: #7f1d1d;
+        color: #fca5a5;
+        padding: 0.2rem 0.3rem;
+        border-radius: 0.3rem;
+    }
+}
+
+button {
+    background: none;
+    border: 1px solid #fff;
+    color: #fff;
+    padding: 0.5rem 1rem;
+    margin: 1.25rem 0.625rem;
+    cursor: pointer;
+    border-radius: 0.25rem;
+}
+
+button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
