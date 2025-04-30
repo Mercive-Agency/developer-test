@@ -41,3 +41,43 @@ footer {
 }
 
 /* Add your CSS below here */
+body {
+    background-color:#000000;
+    overflow: hidden;
+}
+.testimonial {
+    background-color: #333;
+    color: #fff;
+    margin: 10px 0;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    border-left: 5px solid #00BFFF;}
+
+    #testimonial-container {
+        width: 80%;
+        max-width: 800px;
+        margin: 0 auto;
+        height: 80vh;
+        overflow-y: scroll;
+        padding: 20px;
+        scrollbar-gutter: stable;
+    }
+    #testimonial-container::-webkit-scrollbar {
+        width: 10px;  
+    }
+    
+    #testimonial-container::-webkit-scrollbar-thumb {
+        background-color: #a6a5a5; 
+        border-radius: 5px;
+    }
+    
+
+    #testimonial-container::-webkit-scrollbar-track {
+        background-color: #fff; 
+        border-radius: 5px;
+    }    
+
+  
+    
+    

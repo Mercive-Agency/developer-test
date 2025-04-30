@@ -1,6 +1,7 @@
 document.addEventListener('DOMContentLoaded', () => {
   console.log("Page loaded, JavaScript is running!");
 
+  // Add your JS code below here
   const tableBody = document.querySelector('#crypto-table tbody');
   const backButton = document.getElementById('back-button');
   const nextButton = document.getElementById('next-button');
