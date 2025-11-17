@@ -15,7 +15,26 @@
     </header>
 
     <main>
-        <!-- Add your HTML content here -->
+        <section>
+            <table>
+                <caption>
+                    Crypto Prices
+                </caption>
+                    <thead>
+                        <tr>
+                            <th>Coin</th>
+                            <th colspan="2">Price (USD)</th>
+                            <th>Market Cap (USD)</th>
+                        </tr>
+                    </thead>
+                    <tbody id="coin-tbody">
+                    </tbody>
+                </table>
+                <div class="buttons">
+                    <button id="back-btn">BACK</button>
+                    <button id="next-btn">NEXT</button>
+                </div>
+        </section>
     </main>
 
     <footer>
@@ -25,4 +44,20 @@
     <!-- Link to the JavaScript file -->
     <script src="script.js"></script>
 </body>
+    <template id="table-body">
+        <tr>
+            <td class="coin-id">
+                <img class="coin-img" alt="">
+                <div class="coin-name">
+                    <span class="coin-symbol"></span>
+                    <span class="coin-title"></span>
+                </div>
+            </td>
+            <td class="coin-price"></td>
+            <td class="high-low">
+                    <span class="coin-high">H:</span><span class="coin-low">L:</span>
+            </td>
+            <td class="coin-market-cap"></td>
+        </tr>
+    </template>
 </html>
