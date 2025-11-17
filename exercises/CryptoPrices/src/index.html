@@ -16,6 +16,25 @@
 
     <main>
         <!-- Add your HTML content here -->
+        <div class="box">
+            <h1>Crypto Prices</h1>
+
+            <table id="cryptoTable">
+                <thead>
+                    <tr>
+                        <th class="cryptoHeader">Coin</th>
+                        <th>Price (USD)</th>
+                        <th class="cryptoHeader">Market Cap (USD)</th>
+                    </tr>
+                </thead>
+                <tbody id="coinRows"></tbody>
+            </table>
+
+            <div id="pagination">
+                <button id="backBtn" type="button">Back</button>
+                <button id="nextBtn" type="button">Next</button>
+            </div>
+        </div>
     </main>
 
     <footer>

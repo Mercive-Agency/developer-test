@@ -6,10 +6,10 @@
 }
 
 body {
-    font-family: Arial, sans-serif;
+    font-family: monospace;
     line-height: 1.6;
     background-color: #f4f4f4;
-    color: #333;
+    color: white;
 }
 
 /* Basic layout styles */
@@ -35,9 +35,149 @@ footer {
     color: #fff;
     text-align: center;
     padding: 10px;
-    position: absolute;
+    position: fixed;
     bottom: 0;
     width: 100%;
 }
 
+
+
+
 /* Add your CSS below here */
+:root {
+  --whiteColor: #fff;
+  --boxBgColor: #181718;
+
+  --boxPadding: 0rem 1rem 1rem 1rem; 
+
+  --gap: 1rem;
+  --border: 1px solid gray;
+}
+
+
+.box {
+  width: 90%;
+  background: var(--boxBgColor);
+  padding: var(--boxPadding);
+  display: grid;
+  gap: 1rem;
+  margin-bottom: 3rem;
+}
+
+
+/* text */
+h1 {
+  text-align: center;
+  font-size: 1.5rem;
+}
+
+th {
+  padding: 1rem;
+  color: #2eceff;
+  font-size: 1.2rem;
+}
+
+.coins p{
+  color: #aaa;
+  text-transform: uppercase;
+}
+
+
+.high {
+  background-color: #203309;
+  color: #64ff64;
+  padding: 0.5rem;
+  display: inline-block;
+  border-top-left-radius: 3px;
+  border-bottom-left-radius: 3px;
+}
+
+.low {
+  color: #ff6464;
+  background-color: #5c0c1d;
+  padding: 0.5rem;
+  display: inline-block;
+  border-top-right-radius: 3px;
+  border-bottom-right-radius: 3px;
+}
+
+.price {
+  text-align-last: justify;
+  width: 35%;
+}
+
+
+.cryptoHeader{
+  width: 20%;
+}
+
+strong {
+  font-size: 1rem;
+}
+
+
+
+/* button */
+button {
+  padding: 8px 20px;
+  background: #222;
+  color: var(--whiteColor);
+  border: 1px solid rgb(138, 138, 138);
+  cursor: pointer;
+  border-radius: 3px;
+  text-transform: uppercase;
+  font-weight: 700;
+}
+
+#pagination {
+  display: flex;
+  gap: 0.5rem;
+}
+
+button:hover {
+  background: #333;
+} 
+
+
+/*  */
+table {
+  border-collapse: collapse;
+}
+
+th, td {
+  text-align: left;
+}
+
+
+td {
+  padding: 0.3rem 1rem;
+}
+
+.row {
+  display: flex;
+  gap: 1rem;
+  align-items: center; 
+} 
+
+img {
+  width: 4vh;
+  height: 4vh;
+  border-radius: 25px;
+}
+
+thead,
+#coinRows {
+    border: var(--border);
+}
+
+thead th,
+#coinRows td {
+    border-left: var(--border);
+    border-bottom: var(--border);
+    min-height: 4rem !important;
+}
+
+#coinRows td:first-child {
+    border-left: none !important;
+}
+

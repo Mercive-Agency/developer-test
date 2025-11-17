@@ -9,7 +9,8 @@ body {
     font-family: Arial, sans-serif;
     line-height: 1.6;
     background-color: #f4f4f4;
-    color: #333;
+    color: #fff;
+    background-color: #181718;
 }
 
 /* Basic layout styles */
@@ -40,4 +41,66 @@ footer {
     width: 100%;
 }
 
+
+
+
 /* Add your CSS below here */
+:root {
+    --fontFam: monospace;
+
+    --colorWhite: #fff;
+    --bgTestimonialContainer: #222222;
+    --bgTestimonial: #343334;
+    --testimonialBorderLeft: #add8e6;
+
+    --fontSizeS: 1.5rem;
+    --fontSizeM: 2rem;
+
+    --borderRadius: 50%;
+    --displayFlex: flex;
+
+    --padding: 1rem;
+    --gapSmall: 1rem;
+    --gapMed: 2rem;
+}
+
+h2{
+    font-family: var(--fontFam);
+    letter-spacing: normal;
+    font-size: var(--fontSizeM);
+}
+
+h3 {
+    font-family: var(--fontFam);
+    font-size: var(--fontSizeS);
+}
+
+img {
+    width: 13vh;
+    height: 13vh;
+    border-radius: var(--borderRadius);
+}
+
+.testimonial-content {
+    display: var(--displayFlex);
+    padding: var(--padding);
+    gap: var(--gapSmall);
+}
+
+#testimonial-container {
+    display: grid;
+    color: var(--colorWhite);
+    gap: var(--gapMed);
+    height: 70vh;
+    width: 80vw;
+    overflow-y: auto;
+    border-radius: 5px;
+    padding: var(--padding);
+    background-color: var(--bgTestimonialContainer);
+
+    div.testimonial {
+        border-radius: 5px;
+        border-left: 3px solid var(--testimonialBorderLeft);
+        background-color: var(--bgTestimonial);
+    }
+}
