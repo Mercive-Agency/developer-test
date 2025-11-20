@@ -16,8 +16,53 @@
 
     <main>
         <!-- Add your HTML content here -->
-    </main>
+    <section id="crypto-info">
+        <header>
+            <h2>Crypto Prices</h2>
+        </header>
+        <div>
+        <table>
+            <thead>
+                <tr>
+                    <th>Coin</th>
+                    <th>Price (USD)</th>
+                    <th>Market Cap (USD)</th>
+                </tr>
+            </thead>
+            <tbody id="tableBody"></tbody>
+        </table>
 
+        <div class="button-container">
+            <button id="back">BACK</button>
+            <button id="next">NEXT</button>
+        </div>
+    </div>
+    </section>
+    </main>
+            <template id="cryptoTemplate">
+            <tr>
+                <td class="coin">
+                <div class="coin-info">
+                    <img class="coin-img" alt="">
+                    <div class="coin-text">
+                    <span class="coin-symbol"></span>
+                    <span class="coin-name"></span>
+                    </div>
+                </div>
+                </td>
+                <td class="price">
+                    <div class="price-info">
+                        <span class="current-price"></span>
+                        <div class="high-low-container">
+                            <span class="price-high"></span>
+                            <span class="price-low"></span>
+                        </div>
+                    </div>
+                </td>
+
+                <td class="market-cap"></td>
+            </tr>
+            </template>
     <footer>
         <p>&copy; 2024 Mercive</p>
     </footer>
@@ -25,4 +70,5 @@
     <!-- Link to the JavaScript file -->
     <script src="script.js"></script>
 </body>
+
 </html>
