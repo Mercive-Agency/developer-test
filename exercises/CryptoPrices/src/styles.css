@@ -27,7 +27,7 @@ header h1 {
 main {
     display: flex;
     justify-content: center;
-    margin: 40px 0;
+    /*margin: 40px 0;*/
 }
 
 footer {
@@ -36,8 +36,137 @@ footer {
     text-align: center;
     padding: 10px;
     position: absolute;
-    bottom: 0;
+    bottom: 100;
     width: 100%;
 }
 
 /* Add your CSS below here */
+section {
+    background-color: #181718;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    > header {
+        background-color: #181718;
+    }
+    
+}
+table {
+margin: auto;
+padding: 0rem 1rem;
+
+    thead {
+        color: #fff;  
+    }
+
+    th {
+    padding: 1rem 1rem;
+    text-align: start;
+    outline: 1px solid #515151;
+    color: #55C0E2;
+    font-size: 1rem;
+    }
+
+    td {
+        outline: 1px solid #515151;
+        /*border: 1px solid #fff;*/
+        color: #fff;
+        padding: 0rem 1rem;
+    }
+    
+}
+.coin-info {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 1rem 0rem;
+    
+}
+
+.coin-img {
+    width: 32px;
+    height: 32px;
+}
+
+.coin-text {
+    display: flex;
+    flex-direction: column;
+    line-height: 1.1;
+}
+
+.coin-symbol {
+    font-weight: bold;
+    color: #fff;
+    text-transform: uppercase;
+}
+
+.coin-name {
+    font-size: 0.85rem;
+    opacity: 0.8;
+}
+
+.current-price, .market-cap {
+    font-weight: 600;
+}
+
+
+.price-info {
+    display: flex;
+    flex-direction: row;
+    gap: 0.5rem;
+    white-space: nowrap;
+}
+
+.high-low-container {
+    display: flex;
+    
+}
+
+@media (min-width: 600px) {
+    .price-info {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+        
+    }
+
+    .high-low-container {
+        justify-content: flex-end;
+    }
+}
+
+.price-high {
+    background-color: #203209;
+    color: #87DD0E;
+    border-radius: 0.2rem 0rem 0rem 0.2rem;
+    padding: 0.2rem;
+}
+.price-low {
+    background-color: #5C0C1E;
+    color: #D6464B;
+    border-radius: 0rem 0.2rem 0.2rem 0rem;
+    padding: 0.2rem;
+}
+
+.button-container {
+    padding: 1rem;
+    width: 100%;
+    display: flex;       
+    gap: 1rem;
+}
+button {
+        cursor: pointer;
+        border: 1px solid #fff;
+        background-color: transparent;
+        color: #fff;
+        padding: 1rem;
+        border-radius: 0.5rem;
+
+}
+
+button:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+    }
